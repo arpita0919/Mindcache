@@ -182,11 +182,31 @@ a:hover {
   box-shadow: 0 0.75rem 1.5rem rgba(5, 18, 48, 0.18);
 }
 
-.book-card .card-img-top {
-  width: 100%;
-  height: 16rem;
-  object-fit: cover;
+.book-card .card-cover {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem;
   background-color: var(--gray);
+}
+
+.book-card .card-img-top {
+  display: block;
+  width: auto;
+  height: 16rem;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 0.2rem;
+  box-shadow: 0 0.5rem 1rem rgba(5, 18, 48, 0.25);
+}
+
+.catalog-cover {
+  display: block;
+  width: 3rem;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 0.15rem;
+  box-shadow: 0 0.15rem 0.4rem rgba(5, 18, 48, 0.2);
 }
 
 .book-card .card-body {
